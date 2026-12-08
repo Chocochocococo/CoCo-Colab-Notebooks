@@ -8,7 +8,7 @@
 
 | Notebook | 用途 | 在 Colab 開啟 |
 |---|---|---|
-| `MiniMax_H3_zhTW.ipynb` | MiniMax H3 影片生成（ComfyUI 後端）。可用 Colab 表單、Gradio 圖形介面或 JSON 批次操作。 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Chocochocococo/CoCo-Colab-Notebooks/blob/main/MiniMax_H3_zhTW.ipynb) |
+| `MiniMax_H3_zhTW.ipynb` | MiniMax H3 影片生成（ComfyUI 後端）。可用 Colab 表單、Gradio 圖形介面或 JSON 批次操作，也可以開啟 ComfyUI 原本的節點畫面。 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Chocochocococo/CoCo-Colab-Notebooks/blob/main/MiniMax_H3_zhTW.ipynb) |
 | `YuE2_AutoLRC_zhTW.ipynb` | YuE2 歌曲生成，附批量生成、Seed 管理、自動 LRC 歌詞時間軸與 MP3 輸出。可用 Colab 表單或 Gradio 圖形介面操作，圖形介面可以先產生樂譜、修改後再生成，並顯示樂譜的預估長度。 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Chocochocococo/CoCo-Colab-Notebooks/blob/main/YuE2_AutoLRC_zhTW.ipynb) |
 
 ## 使用前請先知道

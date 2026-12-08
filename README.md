@@ -10,7 +10,7 @@ Google Colab notebooks for running open-source AI video and music generation mod
 
 | Notebook | What it does | Open in Colab |
 |---|---|---|
-| `MiniMax_H3_zhTW.ipynb` | MiniMax H3 video generation on a ComfyUI backend. Can be driven from Colab forms, a Gradio panel, or a JSON batch file. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Chocochocococo/CoCo-Colab-Notebooks/blob/main/MiniMax_H3_zhTW.ipynb) |
+| `MiniMax_H3_zhTW.ipynb` | MiniMax H3 video generation on a ComfyUI backend. Can be driven from Colab forms, a Gradio panel, or a JSON batch file, and can also open ComfyUI's own node editor. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Chocochocococo/CoCo-Colab-Notebooks/blob/main/MiniMax_H3_zhTW.ipynb) |
 | `YuE2_AutoLRC_zhTW.ipynb` | YuE2 song generation with batch generation, seed management, automatic LRC lyric timestamps and MP3 export. Can be driven from Colab forms or a Gradio panel. The panel can plan the score first, let you edit it, then generate, and it shows an estimated length for the score. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Chocochocococo/CoCo-Colab-Notebooks/blob/main/YuE2_AutoLRC_zhTW.ipynb) |
 
 ## Before you start
