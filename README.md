@@ -18,7 +18,7 @@ Google Colab notebooks for running open-source AI video and music generation mod
 ## Before you start
 
 - **A paid Colab GPU is required.** These models need an L4 or A100 class GPU (an A100 is recommended for ACE-Step XL). The free T4 is not practical.
-- **Google Drive space is required.** Models are cached in your Drive so they are not downloaded again every session. Each notebook states roughly how much space it needs at the top. The LoRA training notebook is the exception: it downloads the model every session and uses Drive only for training images and results.
+- **Google Drive space is required.** Models are cached in your Drive so they are not downloaded again every session. Each notebook states roughly how much space it needs at the top. The LoRA training notebook is the exception: by default it downloads the model every session and uses Drive only for training images and results, with an option to keep the models in Drive.
 - **Free Colab and the Gradio panels.** Colab does not allow free runtimes to be used mainly through a web UI, so a session using a Gradio panel may be disconnected. Paid plans with a positive compute unit balance are not affected.
 - **Disconnect when you are done.** A running runtime keeps consuming compute units. Use "Runtime → Disconnect and delete runtime" when you finish.
 
